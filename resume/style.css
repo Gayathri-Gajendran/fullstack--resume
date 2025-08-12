@@ -1,0 +1,174 @@
+/* General styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url('images/bg.jpg');  /* Change path if needed */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+form {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    max-width: 500px; /* increased from 400px */
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.form-footer {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.form-footer a {
+    color: #009578;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+.form-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #222;
+}
+.form-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    max-width: 400px;
+    margin: 80px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    position: relative;
+    text-align: center;
+}
+
+
+
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #009578;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+form button:hover {
+    background: #007e66;
+}
+.register-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #008b66;
+    font-weight: bold;
+    text-decoration: none;
+}
+/* Resume display */
+.resume-container {
+    background: white;
+    max-width: 800px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.resume-container h1 {
+    margin-bottom: 10px;
+}
+
+.resume-container h2 {
+    border-bottom: 2px solid #009578;
+    padding-bottom: 5px;
+    color: #009578;
+}
+
+.resume-container p {
+    margin: 5px 0 15px;
+    white-space: pre-wrap;
+}
+
+/* Navigation links */
+a {
+    color: #009578;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+.resume-form {
+    width: 500px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.resume-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.resume-form input,
+.resume-form textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    resize: vertical;
+}
+
+.resume-form button {
+    width: 100%;
+    background-color: #0d9488;
+    color: white;
+    padding: 12px;
+    border: none;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.resume-form button:hover {
+    background-color: #0f766e;
+}
+
